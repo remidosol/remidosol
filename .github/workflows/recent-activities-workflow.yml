@@ -1,7 +1,7 @@
 name: Recent activities workflow
 on:
   schedule:
-    - cron: "* */18 * * *" # Runs every 18 hours
+    - cron: "0 0 */15 * *"
   workflow_dispatch:
 jobs:
   build:
