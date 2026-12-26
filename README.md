@@ -1,6 +1,9 @@
-<h1 align="center">Hi 👋, I'm İbrahim</h1>
+<h1 align="center">Hey there, I'm İbrahim</h1>
 
-<h3 align="center">I'm a Software Developer who works on Full-Stack Web and Mobile Development. Besides that, I enjoy dealing with Embedded Systems, IoT-IoMT, Blockchain, Web 3.0, Cloud Computing and Cyber Security.
+<h3 align="center">
+  Cyber Security Engineer with 5+ years of backend experience.<br>
+  I build cloud services with TypeScript on GCP and AWS, and I test how attackers could break them.
+  I also enjoy embedded systems, blockchain, and medical IoT.
 </h3>
 <br>
 
