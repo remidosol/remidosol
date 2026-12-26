@@ -2,7 +2,7 @@
 
 <h3 align="center">
   Cyber Security Engineer with 5+ years of backend experience.<br>
-  I build cloud services with TypeScript on GCP and AWS, and I test how attackers could break them.
+  I build cloud services with TypeScript on GCP and AWS, and I test how attackers could break them.<br>
   I also enjoy embedded systems, blockchain, and medical IoT.
 </h3>
 <br>
